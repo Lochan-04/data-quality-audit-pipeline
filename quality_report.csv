@@ -1,0 +1,10 @@
+Quality Issue,Before (count),After (count),% Resolved
+Duplicate customer rows,40,0,100.0
+Duplicate order rows,150,0,100.0
+Orphan orders (invalid customer FK),128,0,100.0
+Invalid order dates,133,0,100.0
+Negative qty / invalid price rows,231,0,100.0
+Inconsistent order status values,430,0,100.0
+Missing customer country,31,31,0.0
+Missing customer emails,52,52,0.0
+Unparseable signup dates,41,39,0.0

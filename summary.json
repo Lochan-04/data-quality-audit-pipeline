@@ -1,0 +1,14 @@
+{
+  "raw_customer_rows": 1040,
+  "raw_order_rows": 5150,
+  "clean_customer_rows": 1000,
+  "clean_order_rows": 4532,
+  "customers_deduplicated": 40,
+  "orders_deduplicated": 150,
+  "orders_quarantined": 468,
+  "customers_flagged_for_review": 39,
+  "total_issues_before": 1112,
+  "total_issues_after": 0,
+  "overall_pct_resolved": 100.0,
+  "genuine_data_gaps_flagged": 124
+}

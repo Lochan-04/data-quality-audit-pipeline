@@ -1,0 +1,469 @@
+order_id,customer_id,product,quantity,price,order_date,status,reject_reason
+1011,9403,Bluetooth Speaker,1,3670.16,2025-10-04,Delivered,orphan_customer_id
+1019,9746,Webcam HD,3,4983.42,2024-05-11,Processing,orphan_customer_id
+1053,9587,Webcam HD,4,4509.17,2024-03-11,Shipped,orphan_customer_id
+1072,9611,Noise Cancelling Headphones,3,4353.85,2024-12-25,Cancelled,orphan_customer_id
+1092,9449,USB-C Hub,3,4736.96,2025-07-14,Processing,orphan_customer_id
+1107,9494,Laptop Stand,5,1837.68,2025-11-23,cancelled,orphan_customer_id
+1108,9493,Power Bank,3,1637.11,2025-02-25,cancelled,orphan_customer_id
+1128,9077,Power Bank,2,1455.23,2024-10-07,Returned,orphan_customer_id
+115,9434,Laptop Stand,5,2645.26,2025-05-21,Returned,orphan_customer_id
+1260,9037,Bluetooth Speaker,1,1071.84,2024-12-20,Returned,orphan_customer_id
+1273,9911,Laptop Stand,2,3245.62,2025-11-12,Delivered,orphan_customer_id
+1284,9158,USB-C Hub,3,4869.0,17-06-2024,Processing,orphan_customer_id
+13,9830,Webcam HD,2,4465.12,2024-02-30,Delivered,orphan_customer_id
+1417,9010,USB-C Hub,1,1869.1,2024-11-19,returned,orphan_customer_id
+1430,9357,USB-C Hub,4,2596.89,2025-07-02,Cancelled,orphan_customer_id
+1458,9782,Laptop Stand,3,464.11,2024-11-27,Processing,orphan_customer_id
+1475,9212,Power Bank,2,3120.64,2025-05-16,Returned,orphan_customer_id
+1493,9813,Power Bank,2,1680.02,2024-02-30,Processing,orphan_customer_id
+1503,9052,Wireless Mouse,1,4793.19,13-06-2025,DELIVERED,orphan_customer_id
+1612,9917,Noise Cancelling Headphones,5,2251.91,2025-09-15,Cancelled,orphan_customer_id
+1626,9905,Bluetooth Speaker,5,1449.32,2025-08-06,Delivered,orphan_customer_id
+167,9863,Wireless Mouse,5,4768.21,2025-12-24,Returned,orphan_customer_id
+1685,9011,Phone Case,2,1860.05,2024-05-12,Returned,orphan_customer_id
+1752,9263,Phone Case,3,2825.33,2024-10-15,Cancelled,orphan_customer_id
+1764,9806,Desk Lamp,1,991.19,2024-03-02,Delivered,orphan_customer_id
+1779,9328,Mechanical Keyboard,3,4607.91,2025-05-09,Processing,orphan_customer_id
+1842,9398,Webcam HD,3,548.44,2025-05-23,Shipped,orphan_customer_id
+1882,9307,Wireless Mouse,3,2957.05,2025-02-25,Shipped,orphan_customer_id
+1901,9574,Power Bank,2,859.86,2024-05-08,Returned,orphan_customer_id
+191,9909,Webcam HD,1,781.52,2025-07-28,Processing,orphan_customer_id
+1926,9486,Phone Case,2,829.36,2024-01-15,Cancelled,orphan_customer_id
+2076,9959,Webcam HD,5,3537.83,2025-10-06,Returned,orphan_customer_id
+2094,9619,Mechanical Keyboard,4,3251.89,2024-08-24,Cancelled,orphan_customer_id
+2098,9747,Mechanical Keyboard,4,1497.08,2025-11-20,Returned,orphan_customer_id
+2173,9251,Phone Case,1,1319.05,2025-09-24,Returned,orphan_customer_id
+2236,9224,Noise Cancelling Headphones,5,2227.03,2025-07-06,Delivered,orphan_customer_id
+2301,9614,Power Bank,1,3961.23,2025-03-05,Delivered,orphan_customer_id
+2381,9343,Phone Case,-4,1230.01,2025-08-10,Returned,orphan_customer_id
+2393,9523,Mechanical Keyboard,2,1019.63,2024-09-18,Delivered,orphan_customer_id
+2401,9202,Power Bank,3,2169.12,2024-11-19,Delivered,orphan_customer_id
+2437,9733,Desk Lamp,4,686.07,2025-11-28,Cancelled,orphan_customer_id
+248,9725,Laptop Stand,3,3910.03,2024-05-14,Delivered,orphan_customer_id
+2620,9865,Wireless Mouse,5,4331.98,2025-03-07,Processing,orphan_customer_id
+2637,9939,Laptop Stand,5,1562.01,2024-06-13,Returned,orphan_customer_id
+2649,9093,Webcam HD,5,2069.7,2025-03-15,Processing,orphan_customer_id
+2668,9853,Desk Lamp,4,3660.76,02-02-2024,Processing,orphan_customer_id
+2684,9993,Mechanical Keyboard,1,611.05,2024-03-20,Cancelled,orphan_customer_id
+2688,9545,Wireless Mouse,2,2954.19,2024-06-18,Cancelled,orphan_customer_id
+2719,9389,Noise Cancelling Headphones,2,998.44,2024-02-09,Returned,orphan_customer_id
+2722,9726,Desk Lamp,4,744.37,2024-01-23,Returned,orphan_customer_id
+2747,9682,Desk Lamp,3,4125.15,2024-05-16,Processing,orphan_customer_id
+2787,9123,Power Bank,4,4299.1,2025-06-05,Processing,orphan_customer_id
+2829,9334,Phone Case,4,737.2,2024-07-22,Returned,orphan_customer_id
+2864,9940,Laptop Stand,1,4383.32,2025-11-17,Cancelled,orphan_customer_id
+2893,9889,Noise Cancelling Headphones,4,406.82,2024-12-18,Returned,orphan_customer_id
+3057,9765,Mechanical Keyboard,3,2274.48,2025-03-20,Processing,orphan_customer_id
+3106,9187,Laptop Stand,3,922.24,2024-11-06,Delivered,orphan_customer_id
+3229,9953,Phone Case,1,3841.23,2024-04-17,Shipped,orphan_customer_id
+3237,9156,Laptop Stand,3,3938.2,2024-03-17,Delivered,orphan_customer_id
+3257,9236,Bluetooth Speaker,3,4390.19,2025-12-08,Cancelled,orphan_customer_id
+3286,9645,Power Bank,1,4218.75,2025-08-24,Returned,orphan_customer_id
+3341,9853,Bluetooth Speaker,1,2217.79,2025-04-26,Cancelled,orphan_customer_id
+3394,9841,Bluetooth Speaker,3,1103.25,2025-05-09,Shiped,orphan_customer_id
+3410,9685,USB-C Hub,5,2235.61,2025-03-12,Returned,orphan_customer_id
+3462,9489,Bluetooth Speaker,4,4708.87,2024-07-17,Processing,orphan_customer_id
+3470,9868,Mechanical Keyboard,5,2877.54,2025-08-03,Cancelled,orphan_customer_id
+351,9297,Power Bank,2,2376.67,2024-11-26,Returned,orphan_customer_id
+3540,9778,Bluetooth Speaker,4,4610.83,2025-08-02,Processing,orphan_customer_id
+3560,9740,USB-C Hub,4,2680.69,20-11-2025,Returned,orphan_customer_id
+3590,9072,Wireless Mouse,1,4796.88,2024-01-17,Shipped,orphan_customer_id
+361,9271,Mechanical Keyboard,1,3118.38,2025-11-25,Delivered,orphan_customer_id
+3648,9378,Webcam HD,4,4936.46,2024-03-02,Shipped,orphan_customer_id
+3666,9057,USB-C Hub,2,3063.38,2024-12-20,Delivered,orphan_customer_id
+368,9372,Desk Lamp,3,3826.59,2024-12-11,Cancelled,orphan_customer_id
+3741,9457,Mechanical Keyboard,1,2756.56,2024-03-21,Returned,orphan_customer_id
+3774,9095,Laptop Stand,4,2606.71,2025-02-11,Processing,orphan_customer_id
+3796,9096,Wireless Mouse,2,3209.46,2024-09-03,Delivered,orphan_customer_id
+3808,9423,Webcam HD,2,1982.1,2025-03-08,RETURNED,orphan_customer_id
+3922,9677,Bluetooth Speaker,4,3436.4,2024-02-19,Shipped,orphan_customer_id
+3963,9753,Webcam HD,1,2316.83,2025-11-03,Shiped,orphan_customer_id
+3964,9776,Bluetooth Speaker,5,2327.62,2024-09-03,Shipped,orphan_customer_id
+3966,9678,Webcam HD,5,4410.64,2025-10-24,cancelled,orphan_customer_id
+3993,9482,Webcam HD,1,1894.55,2024-01-21,Cancelled,orphan_customer_id
+4002,9768,USB-C Hub,4,3225.73,2024-09-04,Shipped,orphan_customer_id
+4043,9808,Desk Lamp,3,3240.82,2024-02-23,Processing,orphan_customer_id
+4050,9002,Bluetooth Speaker,5,1925.42,2024-09-21,Returned,orphan_customer_id
+4134,9510,Webcam HD,5,4406.23,2025-05-23,Delivered,orphan_customer_id
+4139,9703,Noise Cancelling Headphones,3,4003.03,2025-02-05,Cancelled,orphan_customer_id
+4189,9513,Power Bank,1,306.35,2024-12-26,Returned,orphan_customer_id
+4218,9802,Mechanical Keyboard,4,587.99,2024-06-23,Returned,orphan_customer_id
+4230,9148,Desk Lamp,1,869.02,2025-09-28,Shipped,orphan_customer_id
+4234,9925,Wireless Mouse,3,4665.61,2025-02-30,Processing,orphan_customer_id
+4259,9218,Bluetooth Speaker,1,3541.69,2025-06-02,Returned,orphan_customer_id
+4304,9510,Wireless Mouse,5,3592.76,2025-08-28,Delivered,orphan_customer_id
+4507,9404,Desk Lamp,5,0,2025-09-28,Cancelled,orphan_customer_id
+4539,9591,Laptop Stand,1,3267.24,2025-11-05,Delivered,orphan_customer_id
+4590,9212,USB-C Hub,2,4712.35,2025-09-08,Cancelled,orphan_customer_id
+4610,9031,Noise Cancelling Headphones,4,531.7,2024-09-21,Delivered,orphan_customer_id
+4629,9787,USB-C Hub,2,577.8,2025-11-19,Delivered,orphan_customer_id
+4666,9257,Noise Cancelling Headphones,4,2673.7,2025-03-02,Shipped,orphan_customer_id
+4672,9088,Laptop Stand,5,1378.22,2025-06-16,Processing,orphan_customer_id
+4678,9935,Wireless Mouse,5,2268.98,2025-05-22,Processing,orphan_customer_id
+4704,9819,Power Bank,5,525.91,2024-11-03,Shipped,orphan_customer_id
+473,9486,Phone Case,4,2058.25,2025-07-06,Returned,orphan_customer_id
+4774,9175,Desk Lamp,3,946.03,2024-03-23,Processing,orphan_customer_id
+4780,9643,Phone Case,5,1180.29,2024-10-23,Cancelled,orphan_customer_id
+4799,9875,Webcam HD,3,2143.69,2024-11-10,Processing,orphan_customer_id
+4802,9471,Noise Cancelling Headphones,4,2638.71,2024-03-04,Delivered,orphan_customer_id
+4804,9754,Bluetooth Speaker,1,705.96,2024-04-25,Cancelled,orphan_customer_id
+4827,9397,Bluetooth Speaker,3,3757.32,2025-04-26,Delivered,orphan_customer_id
+4884,9280,Desk Lamp,3,1506.39,2025-03-27,Returned,orphan_customer_id
+524,9502,Bluetooth Speaker,3,4638.6,2024-01-20,Delivered,orphan_customer_id
+530,9331,Laptop Stand,-4,0,2025-07-16,Processing,orphan_customer_id
+560,9455,Bluetooth Speaker,4,1773.48,2025-03-03,Cancelled,orphan_customer_id
+643,9134,Laptop Stand,5,795.6,2024-04-12,Processing,orphan_customer_id
+65,9673,Bluetooth Speaker,5,1209.93,2024-02-20,Delivered,orphan_customer_id
+703,9920,USB-C Hub,2,794.53,2024-12-13,SHIPPED,orphan_customer_id
+704,9963,Bluetooth Speaker,1,3174.95,2024-01-28,Shipped,orphan_customer_id
+716,9605,Bluetooth Speaker,5,2512.6,2025-11-01,Shipped,orphan_customer_id
+799,9423,USB-C Hub,3,3289.45,2024-05-15,Processing,orphan_customer_id
+805,9400,Wireless Mouse,1,4272.77,2024-09-13,Processing,orphan_customer_id
+883,9769,Wireless Mouse,5,3115.1,2025-02-21,Delivered,orphan_customer_id
+941,9050,Power Bank,4,2540.78,2024-06-21,Delivered,orphan_customer_id
+942,9545,Power Bank,3,2758.69,2025-08-21,Delivered,orphan_customer_id
+1043,44,Noise Cancelling Headphones,1,3073.61,04-10-2024,Shipped,invalid_order_date
+1055,408,Noise Cancelling Headphones,1,1232.51,20-12-2024,Processing,invalid_order_date
+1110,37,Phone Case,4,812.92,27-01-2024,Processing,invalid_order_date
+1178,362,Bluetooth Speaker,1,4777.87,10-10-2025,Delivered,invalid_order_date
+1189,869,Wireless Mouse,4,1457.95,12-06-2024,Returned,invalid_order_date
+1237,648,Laptop Stand,5,954.75,13-12-2024,Shipped,invalid_order_date
+1271,177,Desk Lamp,5,3275.96,22-03-2024,cancelled,invalid_order_date
+1280,620,Webcam HD,3,4319.28,16-09-2025,Shipped,invalid_order_date
+1283,957,Mechanical Keyboard,3,3092.84,11-06-2024,Delivered,invalid_order_date
+1312,934,Mechanical Keyboard,4,1042.06,21-10-2024,Returned,invalid_order_date
+1337,763,Power Bank,3,580.47,17-11-2024,Cancelled,invalid_order_date
+136,845,Laptop Stand,3,2678.77,20-07-2025,Returned,invalid_order_date
+1395,785,Power Bank,4,2699.66,20-11-2025,Cancelled,invalid_order_date
+1443,579,Noise Cancelling Headphones,3,750.62,07-10-2025,Delivered,invalid_order_date
+1500,827,Laptop Stand,1,722.27,15-09-2025,Shipped,invalid_order_date
+1601,899,Power Bank,5,649.2,20-08-2024,Processing,invalid_order_date
+162,209,Mechanical Keyboard,2,4223.28,22-10-2025,Returned,invalid_order_date
+1646,562,USB-C Hub,2,475.99,25-05-2024,Returned,invalid_order_date
+1676,930,Desk Lamp,4,2951.81,14-06-2025,Cancelled,invalid_order_date
+1777,339,USB-C Hub,3,354.53,03-09-2024,Processing,invalid_order_date
+1784,796,Laptop Stand,5,585.33,19-08-2025,Delivered,invalid_order_date
+1804,536,Noise Cancelling Headphones,1,2025.24,14-07-2024,Returned,invalid_order_date
+1826,94,Bluetooth Speaker,5,87921.47,06-10-2024,Processing,invalid_order_date
+1827,908,Bluetooth Speaker,1,1779.42,24-02-2025,Shipped,invalid_order_date
+1835,831,Power Bank,1,1301.12,09-01-2024,Cancelled,invalid_order_date
+1938,480,Wireless Mouse,1,1608.69,27-11-2024,Delivered,invalid_order_date
+1985,264,Webcam HD,1,407.35,11-06-2024,Delivered,invalid_order_date
+2019,339,Desk Lamp,5,4959.08,01-04-2024,Delivered,invalid_order_date
+2026,94,Phone Case,2,4799.78,02-05-2024,Cancelled,invalid_order_date
+2078,168,Phone Case,4,4686.74,28-03-2024,Returned,invalid_order_date
+2095,908,Laptop Stand,5,4348.77,09-08-2024,Processing,invalid_order_date
+210,252,Phone Case,3,1646.76,09-02-2024,Cancelled,invalid_order_date
+2122,265,Phone Case,3,2556.88,18-05-2025,Cancelled,invalid_order_date
+2180,785,Desk Lamp,4,321.02,06-05-2024,Returned,invalid_order_date
+2196,97,USB-C Hub,1,3142.7,07-06-2024,Returned,invalid_order_date
+2396,850,Noise Cancelling Headphones,2,4818.72,19-03-2024,Returned,invalid_order_date
+2423,810,Mechanical Keyboard,5,1672.89,14-05-2024,shipped,invalid_order_date
+2438,900,Desk Lamp,3,4510.66,22-03-2025,Processing,invalid_order_date
+2461,794,Noise Cancelling Headphones,5,4897.46,13-01-2025,Returned,invalid_order_date
+2609,135,USB-C Hub,-5,1508.12,05-02-2025,Shipped,invalid_order_date
+2648,109,Noise Cancelling Headphones,4,1047.12,14-03-2024,Shipped,invalid_order_date
+2742,625,Phone Case,4,4026.34,19-05-2024,Returned,invalid_order_date
+2760,486,Laptop Stand,4,575.97,04-01-2024,delivered,invalid_order_date
+2773,279,Mechanical Keyboard,2,2537.32,22-08-2025,Delivered,invalid_order_date
+278,940,USB-C Hub,2,0,21-02-2025,Shipped,invalid_order_date
+2874,500,Laptop Stand,3,1783.84,26-04-2025,Delivered,invalid_order_date
+2896,576,Webcam HD,4,1614.68,28-02-2024,Delivered,invalid_order_date
+2939,367,Phone Case,1,3119.58,19-05-2024,Processing,invalid_order_date
+2987,262,Wireless Mouse,4,2849.93,12-04-2025,Cancelled,invalid_order_date
+3088,815,Laptop Stand,1,2127.38,04-07-2024,Delivered,invalid_order_date
+3147,774,Desk Lamp,3,2715.56,14-11-2024,Delivered,invalid_order_date
+3148,530,Mechanical Keyboard,5,1448.12,28-09-2025,Shipped,invalid_order_date
+3163,900,Wireless Mouse,2,2537.13,18-07-2025,Processing,invalid_order_date
+3184,859,Bluetooth Speaker,3,2431.78,09-03-2025,Processing,invalid_order_date
+3186,106,Wireless Mouse,2,4605.72,16-09-2024,Delivered,invalid_order_date
+3196,750,Wireless Mouse,2,4813.43,28-05-2024,Processing,invalid_order_date
+3204,311,Webcam HD,3,2445.11,24-04-2025,Cancelled,invalid_order_date
+3232,729,Bluetooth Speaker,3,2459.13,08-06-2024,Cancelled,invalid_order_date
+3235,674,Desk Lamp,4,335.78,25-09-2025,Returned,invalid_order_date
+3285,682,Webcam HD,2,1416.6,12-09-2024,Cancelled,invalid_order_date
+3317,817,Power Bank,3,700.04,07-08-2025,Returned,invalid_order_date
+3346,955,USB-C Hub,3,4096.72,16-02-2025,Processing,invalid_order_date
+3359,913,Webcam HD,5,3674.16,14-08-2025,Shipped,invalid_order_date
+3364,879,Webcam HD,4,352.62,24-07-2025,Returned,invalid_order_date
+3379,359,Mechanical Keyboard,2,2787.21,08-06-2024,Processing,invalid_order_date
+3402,443,Phone Case,5,4910.72,05-11-2025,Shipped,invalid_order_date
+3405,461,Wireless Mouse,3,3003.14,19-08-2024,Cancelled,invalid_order_date
+3447,161,Webcam HD,3,4321.5,08-06-2024,Returned,invalid_order_date
+3497,144,Phone Case,4,3173.04,10-05-2025,Delivered,invalid_order_date
+3526,973,USB-C Hub,4,1771.03,07-10-2025,Delivered,invalid_order_date
+3566,780,Mechanical Keyboard,3,1715.04,26-04-2025,Processing,invalid_order_date
+3582,717,Laptop Stand,5,4829.83,18-11-2025,Delivered,invalid_order_date
+3595,827,USB-C Hub,5,838.22,05-10-2025,Returned,invalid_order_date
+3616,622,Bluetooth Speaker,1,3497.91,26-10-2025,Returned,invalid_order_date
+3639,477,Desk Lamp,1,4435.76,22-06-2024,Shipped,invalid_order_date
+3659,37,Wireless Mouse,5,1135.33,19-07-2024,Processing,invalid_order_date
+3727,285,Wireless Mouse,1,4613.92,19-12-2024,Delivered,invalid_order_date
+3859,588,Power Bank,1,3398.86,14-03-2024,RETURNED,invalid_order_date
+3903,331,USB-C Hub,2,3256.42,21-04-2025,Returned,invalid_order_date
+3918,60,Power Bank,4,1319.84,24-03-2024,Shipped,invalid_order_date
+3929,835,USB-C Hub,3,2265.79,16-05-2025,Delivered,invalid_order_date
+3955,79,Phone Case,1,2819.46,05-10-2025,Returned,invalid_order_date
+4017,16,Desk Lamp,1,1602.61,05-06-2025,Returned,invalid_order_date
+4030,750,Power Bank,2,4047.51,15-05-2025,Processing,invalid_order_date
+4087,635,Phone Case,3,822.86,23-01-2024,Returned,invalid_order_date
+4090,336,Bluetooth Speaker,4,1704.44,15-10-2025,Processing,invalid_order_date
+4093,723,Phone Case,5,3072.2,26-01-2025,Cancelled,invalid_order_date
+4260,145,Phone Case,2,534.77,02-09-2025,Delivered,invalid_order_date
+4282,224,USB-C Hub,4,2141.71,17-03-2024,Cancelled,invalid_order_date
+4340,189,Bluetooth Speaker,3,2968.0,07-01-2025,Delivered,invalid_order_date
+4354,117,Power Bank,5,4523.49,19-08-2024,Processing,invalid_order_date
+4389,112,Webcam HD,-5,2982.11,24-05-2025,Delivered,invalid_order_date
+4450,879,Noise Cancelling Headphones,3,800.11,09-08-2025,Shipped,invalid_order_date
+4480,805,Wireless Mouse,1,2465.82,28-04-2024,Delivered,invalid_order_date
+4490,572,Power Bank,4,4980.52,10-06-2025,Cancelled,invalid_order_date
+4511,857,Wireless Mouse,2,2837.12,04-03-2025,Delivered,invalid_order_date
+455,565,Noise Cancelling Headphones,4,2540.25,01-05-2024,Returned,invalid_order_date
+4558,48,Power Bank,1,1336.19,06-03-2025,Returned,invalid_order_date
+4571,479,Laptop Stand,2,3969.5,21-05-2024,Cancelled,invalid_order_date
+4605,588,Mechanical Keyboard,1,2570.64,21-04-2025,Shipped,invalid_order_date
+463,195,Wireless Mouse,4,3601.18,24-04-2025,Returned,invalid_order_date
+4686,745,Laptop Stand,3,656.43,27-06-2024,Returned,invalid_order_date
+4729,473,Phone Case,1,4193.68,09-04-2025,Processing,invalid_order_date
+4758,4,Desk Lamp,5,1847.72,22-03-2025,Shipped,invalid_order_date
+4777,759,Webcam HD,4,2556.21,03-07-2025,Delivered,invalid_order_date
+4791,401,Phone Case,2,3123.87,09-07-2024,Returned,invalid_order_date
+4837,476,Bluetooth Speaker,4,816.48,23-03-2025,Returned,invalid_order_date
+4871,868,Wireless Mouse,4,657.44,01-11-2024,Processing,invalid_order_date
+4878,881,Webcam HD,2,819.11,18-07-2025,Shipped,invalid_order_date
+4880,778,Wireless Mouse,4,3761.35,24-05-2024,Returned,invalid_order_date
+4904,161,Noise Cancelling Headphones,5,1380.18,07-01-2024,Returned,invalid_order_date
+4927,278,Mechanical Keyboard,1,321.46,26-01-2025,Processing,invalid_order_date
+4951,836,Desk Lamp,4,2362.55,10-06-2025,Shipped,invalid_order_date
+4958,12,Webcam HD,3,4913.35,06-06-2024,Cancel,invalid_order_date
+4977,348,Desk Lamp,2,0,19-10-2025,Shipped,invalid_order_date
+4989,788,Laptop Stand,2,406.94,24-05-2024,Returned,invalid_order_date
+4993,205,Noise Cancelling Headphones,2,1766.77,08-09-2024,Cancelled,invalid_order_date
+502,164,Noise Cancelling Headphones,2,3081.93,15-09-2024,Returned,invalid_order_date
+506,548,Bluetooth Speaker,1,3347.63,03-06-2025,DELIVERED,invalid_order_date
+518,556,Webcam HD,1,1249.91,15-10-2025,cancelled,invalid_order_date
+590,950,Power Bank,1,3276.57,10-11-2024,SHIPPED,invalid_order_date
+651,532,Desk Lamp,1,3500.45,08-02-2024,Shipped,invalid_order_date
+685,342,Noise Cancelling Headphones,1,4162.12,11-12-2025,Shipped,invalid_order_date
+723,397,Desk Lamp,2,2318.68,05-09-2025,Shipped,invalid_order_date
+731,715,Power Bank,5,789.58,23-07-2025,Returned,invalid_order_date
+886,36,Mechanical Keyboard,4,1142.73,17-11-2025,Shipped,invalid_order_date
+892,892,Bluetooth Speaker,2,331.7,17-04-2025,Returned,invalid_order_date
+1013,685,Noise Cancelling Headphones,-5,2728.45,2025-03-11,SHIPPED,invalid_quantity_or_price
+1066,735,Power Bank,2,0,2024-08-20,Processing,invalid_quantity_or_price
+1129,373,Phone Case,5,0,2025-06-21,Cancelled,invalid_quantity_or_price
+113,517,Mechanical Keyboard,-4,3417.25,2025-04-14,Processing,invalid_quantity_or_price
+114,258,Noise Cancelling Headphones,5,68192.63,2024-01-21,Returned,invalid_quantity_or_price
+1148,926,Wireless Mouse,4,0,2024-01-21,Delivered,invalid_quantity_or_price
+1221,747,Noise Cancelling Headphones,-2,755.99,2025-04-21,Delivered,invalid_quantity_or_price
+1240,501,Bluetooth Speaker,-3,3738.72,2025-02-30,shipped,invalid_quantity_or_price
+1253,566,Phone Case,-2,3183.47,2024-01-22,Delivered,invalid_quantity_or_price
+1258,256,Wireless Mouse,4,86992.08,2024-07-02,Cancelled,invalid_quantity_or_price
+1327,806,Noise Cancelling Headphones,-5,3675.27,2025-05-17,Processing,invalid_quantity_or_price
+135,843,Phone Case,-4,3762.63,2025-12-14,Shipped,invalid_quantity_or_price
+1350,53,Noise Cancelling Headphones,3,0,2025-02-27,Cancel,invalid_quantity_or_price
+1358,104,Bluetooth Speaker,1,55585.02,2024-03-18,Processing,invalid_quantity_or_price
+137,756,Webcam HD,-4,3566.49,2024-11-21,Delivered,invalid_quantity_or_price
+146,122,USB-C Hub,2,88699.55,2025-05-24,Processing,invalid_quantity_or_price
+1466,521,Noise Cancelling Headphones,-5,4455.78,2024-09-18,Shipped,invalid_quantity_or_price
+1480,126,USB-C Hub,4,95410.65,2025-09-08,Cancelled,invalid_quantity_or_price
+149,633,Phone Case,2,0,2025-02-01,Processing,invalid_quantity_or_price
+1508,904,Noise Cancelling Headphones,2,0,2025-03-02,Shipped,invalid_quantity_or_price
+1554,69,Mechanical Keyboard,1,0,2025-02-07,Delivered,invalid_quantity_or_price
+1575,536,Laptop Stand,-1,4913.0,2024-06-19,Processing,invalid_quantity_or_price
+1630,159,Noise Cancelling Headphones,-1,1828.54,2024-09-27,Processing,invalid_quantity_or_price
+1673,23,Desk Lamp,-2,909.94,2025-09-21,Shipped,invalid_quantity_or_price
+1727,141,Mechanical Keyboard,4,81943.14,2025-10-19,Shipped,invalid_quantity_or_price
+1730,656,Laptop Stand,2,0,2024-04-07,Processing,invalid_quantity_or_price
+1731,737,Desk Lamp,-1,1905.13,2024-01-09,Cancelled,invalid_quantity_or_price
+1735,427,Desk Lamp,1,0,2025-12-03,Returned,invalid_quantity_or_price
+175,350,Phone Case,-2,3342.77,2024-08-17,Returned,invalid_quantity_or_price
+1768,688,Power Bank,-2,2665.27,2025-06-26,Cancelled,invalid_quantity_or_price
+1783,896,Power Bank,4,0,2025-10-17,Returned,invalid_quantity_or_price
+1810,136,Desk Lamp,3,0,2024-07-01,Cancelled,invalid_quantity_or_price
+1846,749,Wireless Mouse,5,0,2024-02-03,Shipped,invalid_quantity_or_price
+1883,516,Desk Lamp,2,54702.29,2025-09-18,Shipped,invalid_quantity_or_price
+1893,617,USB-C Hub,-1,3462.69,2024-03-02,returned,invalid_quantity_or_price
+1898,237,Phone Case,4,70703.96,2025-10-04,Returned,invalid_quantity_or_price
+190,881,Phone Case,5,0,2025-10-27,Processing,invalid_quantity_or_price
+1931,226,Phone Case,2,0,2024-01-18,SHIPPED,invalid_quantity_or_price
+1983,558,Desk Lamp,4,0,2025-10-15,Cancelled,invalid_quantity_or_price
+1995,283,Noise Cancelling Headphones,-4,1638.92,2025-07-09,Shipped,invalid_quantity_or_price
+2005,886,Webcam HD,-5,3621.8,2025-04-11,processing,invalid_quantity_or_price
+2030,369,Power Bank,2,0,2025-03-26,Processing,invalid_quantity_or_price
+2068,292,Laptop Stand,5,68498.58,2024-02-10,Processing,invalid_quantity_or_price
+212,432,USB-C Hub,-2,4067.31,2025-02-30,Returned,invalid_quantity_or_price
+2129,750,USB-C Hub,5,0,2025-12-22,Cancelled,invalid_quantity_or_price
+2136,308,Noise Cancelling Headphones,4,0,2025-10-07,Shipped,invalid_quantity_or_price
+2137,342,USB-C Hub,-4,2698.56,2024-04-07,Shipped,invalid_quantity_or_price
+2140,519,Power Bank,2,64196.16,2024-06-26,Delivered,invalid_quantity_or_price
+2230,513,Power Bank,3,0,2025-01-17,Delivered,invalid_quantity_or_price
+2239,3,Wireless Mouse,1,0,2025-04-26,Cancelled,invalid_quantity_or_price
+2257,927,Laptop Stand,-4,1367.79,2025-11-07,Processing,invalid_quantity_or_price
+2331,910,Phone Case,-3,4159.29,2025-09-28,shipped,invalid_quantity_or_price
+2346,467,USB-C Hub,-2,579.29,2024-03-21,Delivered,invalid_quantity_or_price
+2361,225,Noise Cancelling Headphones,-2,896.94,2024-08-06,Returned,invalid_quantity_or_price
+2375,595,Power Bank,-5,4099.12,2025-12-26,Delivered,invalid_quantity_or_price
+2392,497,Noise Cancelling Headphones,-4,3296.24,2025-08-20,Delivered,invalid_quantity_or_price
+2400,997,Webcam HD,4,0,2025-03-13,SHIPPED,invalid_quantity_or_price
+2406,93,Laptop Stand,-2,1453.71,2025-02-10,Returned,invalid_quantity_or_price
+2409,941,Webcam HD,1,58624.31,2025-07-07,Delivered,invalid_quantity_or_price
+2432,981,Wireless Mouse,5,0,2025-11-11,Processing,invalid_quantity_or_price
+2465,478,Power Bank,1,0,2024-07-21,Processing,invalid_quantity_or_price
+2471,466,Laptop Stand,4,55400.14,2024-10-14,Returned,invalid_quantity_or_price
+2482,255,Wireless Mouse,-2,2890.2,2025-10-15,Processing,invalid_quantity_or_price
+2494,972,Noise Cancelling Headphones,5,0,2024-06-13,Returned,invalid_quantity_or_price
+25,969,Webcam HD,-1,820.54,2025-08-20,Shipped,invalid_quantity_or_price
+2522,941,Power Bank,3,0,2024-11-06,Returned,invalid_quantity_or_price
+2541,167,Desk Lamp,2,0,2024-02-20,Processing,invalid_quantity_or_price
+2555,655,Wireless Mouse,2,0,2024-10-09,Cancelled,invalid_quantity_or_price
+2591,919,Desk Lamp,1,93303.19,2025-06-14,Returned,invalid_quantity_or_price
+2623,923,Webcam HD,-4,3515.6,2025-05-11,Processing,invalid_quantity_or_price
+2665,608,Desk Lamp,1,0,2024-11-28,SHIPPED,invalid_quantity_or_price
+2666,756,Bluetooth Speaker,-5,4427.92,2024-03-19,Returned,invalid_quantity_or_price
+2667,536,Desk Lamp,1,71506.59,2024-01-21,cancelled,invalid_quantity_or_price
+2680,839,Power Bank,-5,649.84,2024-10-21,Processing,invalid_quantity_or_price
+2689,944,Mechanical Keyboard,-2,4979.87,2024-04-06,Cancelled,invalid_quantity_or_price
+2721,896,Wireless Mouse,3,0,2025-05-08,Processing,invalid_quantity_or_price
+274,875,Webcam HD,-4,4267.41,2025-05-04,Returned,invalid_quantity_or_price
+2751,445,Webcam HD,2,0,2025-03-25,DELIVERED,invalid_quantity_or_price
+2753,506,Noise Cancelling Headphones,-2,1698.71,2025-02-30,Delivered,invalid_quantity_or_price
+2807,514,Bluetooth Speaker,-1,1949.52,2024-03-08,Delivered,invalid_quantity_or_price
+2813,991,Phone Case,-2,1073.24,2024-01-26,Processing,invalid_quantity_or_price
+2854,813,Webcam HD,2,0,2024-02-13,Processing,invalid_quantity_or_price
+286,807,Noise Cancelling Headphones,1,0,2025-07-20,Returned,invalid_quantity_or_price
+2863,344,USB-C Hub,2,0,2025-02-18,Cancelled,invalid_quantity_or_price
+2867,465,Webcam HD,-2,2977.05,2024-04-23,Shipped,invalid_quantity_or_price
+289,263,Webcam HD,4,0,2025-03-08,Delivered,invalid_quantity_or_price
+2899,487,Webcam HD,-5,3661.36,2024-09-02,SHIPPED,invalid_quantity_or_price
+290,817,Wireless Mouse,-1,899.1,2025-09-21,Cancelled,invalid_quantity_or_price
+2915,97,Phone Case,-4,1874.21,2024-02-22,Cancelled,invalid_quantity_or_price
+2919,654,Webcam HD,1,0,2024-09-12,Cancelled,invalid_quantity_or_price
+2925,150,Bluetooth Speaker,1,0,2025-03-07,Cancelled,invalid_quantity_or_price
+2948,748,Wireless Mouse,-2,4944.25,2025-07-28,Delivered,invalid_quantity_or_price
+2973,112,Desk Lamp,3,0,2024-10-03,Delivered,invalid_quantity_or_price
+3005,636,Webcam HD,-2,668.75,2024-02-05,Delivered,invalid_quantity_or_price
+3029,908,Wireless Mouse,2,57171.57,2025-08-04,Shipped,invalid_quantity_or_price
+3030,329,Wireless Mouse,-4,990.26,2024-11-15,Returned,invalid_quantity_or_price
+3043,641,Bluetooth Speaker,-5,3640.62,2024-04-26,Processing,invalid_quantity_or_price
+3048,178,Wireless Mouse,-5,3778.09,2024-11-13,Returned,invalid_quantity_or_price
+305,814,USB-C Hub,2,0,2025-06-20,Processsing,invalid_quantity_or_price
+3085,500,Power Bank,5,72620.96,2024-09-28,Returned,invalid_quantity_or_price
+3105,710,Laptop Stand,-1,2549.46,2024-12-10,Shipped,invalid_quantity_or_price
+3111,316,Phone Case,4,96890.2,2024-02-22,Returned,invalid_quantity_or_price
+3122,670,Laptop Stand,3,88302.3,2025-11-06,Returned,invalid_quantity_or_price
+3133,818,Noise Cancelling Headphones,-3,1586.65,2025-04-09,Cancelled,invalid_quantity_or_price
+315,437,Phone Case,4,0,2025-08-11,Cancelled,invalid_quantity_or_price
+3150,23,Bluetooth Speaker,2,0,2025-10-11,Shipped,invalid_quantity_or_price
+3155,387,USB-C Hub,2,82979.24,2024-11-05,Delivered,invalid_quantity_or_price
+321,969,Desk Lamp,-5,3860.69,2024-08-21,Returned,invalid_quantity_or_price
+3226,454,Desk Lamp,3,0,2024-02-07,Processing,invalid_quantity_or_price
+3234,486,USB-C Hub,-1,4153.35,2025-12-08,shipped,invalid_quantity_or_price
+3261,954,Desk Lamp,2,80844.15,2024-11-11,Processsing,invalid_quantity_or_price
+3270,380,Bluetooth Speaker,-2,2990.16,2025-05-04,Cancelled,invalid_quantity_or_price
+3289,796,USB-C Hub,4,0,2024-12-24,Cancelled,invalid_quantity_or_price
+3306,974,Mechanical Keyboard,5,0,2024-12-25,Shipped,invalid_quantity_or_price
+3327,652,Desk Lamp,-2,4803.77,2025-03-02,Cancelled,invalid_quantity_or_price
+3328,559,Power Bank,5,0,2024-11-10,Shipped,invalid_quantity_or_price
+3329,514,Desk Lamp,5,72567.17,2024-11-06,Processing,invalid_quantity_or_price
+333,299,Power Bank,1,0,2025-09-01,Delivered,invalid_quantity_or_price
+3334,723,Noise Cancelling Headphones,4,0,2024-09-03,Cancelled,invalid_quantity_or_price
+334,335,Desk Lamp,4,0,2024-03-18,Processing,invalid_quantity_or_price
+3343,791,Webcam HD,-1,421.19,2024-12-03,Cancelled,invalid_quantity_or_price
+3350,780,Power Bank,5,67249.74,2024-08-13,DELIVERED,invalid_quantity_or_price
+3390,154,Wireless Mouse,-2,3500.2,2024-02-24,Processing,invalid_quantity_or_price
+340,401,Noise Cancelling Headphones,2,0,2024-10-24,Processing,invalid_quantity_or_price
+3418,985,Wireless Mouse,1,0,2025-01-20,Shipped,invalid_quantity_or_price
+345,474,Wireless Mouse,1,0,2025-07-11,Processing,invalid_quantity_or_price
+3458,710,Desk Lamp,-1,4589.65,2024-12-25,Returned,invalid_quantity_or_price
+3469,779,Noise Cancelling Headphones,-5,3254.41,2025-02-21,Shipped,invalid_quantity_or_price
+3483,412,Phone Case,-2,2745.01,2025-03-10,Processing,invalid_quantity_or_price
+3487,109,Phone Case,-5,2961.05,2025-06-09,Processing,invalid_quantity_or_price
+3508,114,Power Bank,-1,1765.64,2025-02-23,Delivered,invalid_quantity_or_price
+3578,66,Phone Case,-2,4940.9,2025-01-07,Returned,invalid_quantity_or_price
+3581,816,Wireless Mouse,5,0,2025-04-02,Returned,invalid_quantity_or_price
+3585,734,Desk Lamp,3,93345.66,2025-09-12,Delivered,invalid_quantity_or_price
+3598,10,USB-C Hub,2,95145.4,2025-06-09,DELIVERED,invalid_quantity_or_price
+3609,837,Webcam HD,3,0,2025-03-15,Processing,invalid_quantity_or_price
+3621,610,Desk Lamp,-1,335.48,2024-05-15,Processing,invalid_quantity_or_price
+3630,871,Mechanical Keyboard,-3,1768.37,2025-05-09,Shipped,invalid_quantity_or_price
+3667,592,Desk Lamp,-5,988.52,2024-06-08,Shipped,invalid_quantity_or_price
+3669,920,Power Bank,2,89588.22,2024-11-15,Processing,invalid_quantity_or_price
+3678,928,Power Bank,-3,365.24,2024-12-23,delivered,invalid_quantity_or_price
+369,249,USB-C Hub,5,0,2024-11-23,Delivered,invalid_quantity_or_price
+377,21,Desk Lamp,-4,4313.0,2025-10-18,Delivered,invalid_quantity_or_price
+381,963,Desk Lamp,-3,2103.98,2025-11-19,Shipped,invalid_quantity_or_price
+3825,422,Mechanical Keyboard,-4,2010.23,2025-07-14,Cancelled,invalid_quantity_or_price
+3872,563,USB-C Hub,-5,3337.96,2025-08-03,Processing,invalid_quantity_or_price
+3913,190,Mechanical Keyboard,2,0,2025-03-05,DELIVERED,invalid_quantity_or_price
+3939,703,Webcam HD,-4,450.31,2024-09-15,Shipped,invalid_quantity_or_price
+3944,46,USB-C Hub,-5,4134.9,2025-12-11,Cancelled,invalid_quantity_or_price
+3969,649,Bluetooth Speaker,-5,3884.21,2024-02-30,Shipped,invalid_quantity_or_price
+3970,353,Laptop Stand,1,0,2024-04-26,Processing,invalid_quantity_or_price
+3992,329,Power Bank,5,0,2025-02-15,Delivered,invalid_quantity_or_price
+4062,59,Webcam HD,5,0,2025-03-09,Cancelled,invalid_quantity_or_price
+4079,747,Power Bank,3,74413.64,2024-02-30,Returned,invalid_quantity_or_price
+4105,133,Phone Case,2,81542.87,2024-04-04,Processing,invalid_quantity_or_price
+4112,22,Noise Cancelling Headphones,-2,4577.2,2025-07-12,Cancelled,invalid_quantity_or_price
+4113,993,Wireless Mouse,2,96393.14,2024-02-30,Shipped,invalid_quantity_or_price
+4114,824,Laptop Stand,-4,1278.86,2024-01-04,Delivered,invalid_quantity_or_price
+4128,525,Power Bank,-3,3049.46,2024-12-28,Cancelled,invalid_quantity_or_price
+4147,980,USB-C Hub,2,0,2025-12-28,Processing,invalid_quantity_or_price
+4178,576,Wireless Mouse,1,0,2025-02-28,Delivered,invalid_quantity_or_price
+418,552,Phone Case,3,89330.82,2025-04-16,Processing,invalid_quantity_or_price
+4227,585,USB-C Hub,-3,2494.3,2025-07-28,Cancelled,invalid_quantity_or_price
+4285,562,Laptop Stand,-5,578.86,2025-03-24,Cancelled,invalid_quantity_or_price
+4293,305,Power Bank,1,0,2024-08-06,Returned,invalid_quantity_or_price
+4311,825,Power Bank,2,71214.67,2024-07-21,Delivered,invalid_quantity_or_price
+4313,906,Wireless Mouse,-3,1148.03,2024-06-15,Delivered,invalid_quantity_or_price
+4331,899,Laptop Stand,-1,630.85,2024-08-24,Cancelled,invalid_quantity_or_price
+4336,98,Power Bank,-1,1443.23,2025-05-18,Cancelled,invalid_quantity_or_price
+4348,913,Power Bank,-5,2904.28,2025-08-14,Processing,invalid_quantity_or_price
+4368,551,Wireless Mouse,-3,744.46,2024-12-10,Returned,invalid_quantity_or_price
+4369,438,Desk Lamp,4,73311.9,2025-05-09,Delivered,invalid_quantity_or_price
+4429,5,Power Bank,-5,2928.33,2024-09-15,Delivered,invalid_quantity_or_price
+4441,978,Mechanical Keyboard,1,0,2024-01-15,Returned,invalid_quantity_or_price
+4455,222,Phone Case,4,0,2024-05-19,Delivered,invalid_quantity_or_price
+4470,279,Desk Lamp,1,94689.42,2024-04-28,Processing,invalid_quantity_or_price
+4491,146,Laptop Stand,-1,2325.29,2025-12-02,Processing,invalid_quantity_or_price
+4496,248,Wireless Mouse,1,0,2024-09-09,Shipped,invalid_quantity_or_price
+4502,358,Desk Lamp,4,62623.44,2025-04-22,Delivered,invalid_quantity_or_price
+4522,13,Phone Case,4,0,2024-04-22,Cancelled,invalid_quantity_or_price
+4537,195,Desk Lamp,3,0,2025-05-10,Cancelled,invalid_quantity_or_price
+4582,164,Wireless Mouse,-1,2111.11,2024-09-25,Cancelled,invalid_quantity_or_price
+4596,683,Wireless Mouse,1,61576.78,2024-03-09,Shipped,invalid_quantity_or_price
+4608,3,Power Bank,3,0,2024-09-10,Processing,invalid_quantity_or_price
+4622,557,Bluetooth Speaker,-2,2848.32,2024-10-02,Shipped,invalid_quantity_or_price
+4626,314,Webcam HD,1,97203.75,2025-08-25,Shipped,invalid_quantity_or_price
+4640,120,Mechanical Keyboard,-2,730.77,2025-12-07,Cancelled,invalid_quantity_or_price
+4676,837,USB-C Hub,5,0,2024-06-26,Processing,invalid_quantity_or_price
+4714,328,Bluetooth Speaker,3,79674.6,2025-07-06,Shipped,invalid_quantity_or_price
+4721,394,Webcam HD,5,0,2025-06-27,Processing,invalid_quantity_or_price
+4748,416,Noise Cancelling Headphones,1,79199.59,2025-04-04,Returned,invalid_quantity_or_price
+4751,808,Laptop Stand,-2,1204.45,2025-04-12,Processing,invalid_quantity_or_price
+4811,22,Power Bank,1,0,2025-04-06,Returned,invalid_quantity_or_price
+4834,142,Mechanical Keyboard,3,77768.09,2025-02-11,Cancelled,invalid_quantity_or_price
+4848,833,Power Bank,4,0,2024-07-27,Returned,invalid_quantity_or_price
+486,390,Desk Lamp,-5,1739.3,2024-04-11,Processing,invalid_quantity_or_price
+4938,63,Laptop Stand,3,91348.11,2024-01-10,Delivered,invalid_quantity_or_price
+4973,113,Phone Case,5,0,2024-09-28,Shipped,invalid_quantity_or_price
+603,305,USB-C Hub,5,97089.97,2025-05-22,processing,invalid_quantity_or_price
+702,873,Laptop Stand,-2,752.74,2024-08-22,Processing,invalid_quantity_or_price
+705,453,Webcam HD,-5,3266.08,2024-03-11,Shipped,invalid_quantity_or_price
+732,498,Mechanical Keyboard,-1,1255.71,2024-09-08,Cancelled,invalid_quantity_or_price
+786,914,Wireless Mouse,4,54378.09,2025-04-27,DELIVERED,invalid_quantity_or_price
+797,520,USB-C Hub,4,0,2025-05-22,Cancelled,invalid_quantity_or_price
+824,499,Laptop Stand,-5,2264.29,2024-05-04,Processing,invalid_quantity_or_price
+829,719,USB-C Hub,2,63245.19,2025-06-04,Shipped,invalid_quantity_or_price
+84,85,Webcam HD,4,72068.32,2025-08-20,Cancelled,invalid_quantity_or_price
+841,712,Mechanical Keyboard,1,61023.32,2025-11-12,Delivered,invalid_quantity_or_price
+856,580,Phone Case,1,60951.58,2024-03-24,Shipped,invalid_quantity_or_price
+890,619,Phone Case,5,63252.52,2025-12-11,Returned,invalid_quantity_or_price
+897,750,Wireless Mouse,5,58610.59,2024-03-03,DELIVERED,invalid_quantity_or_price
+936,282,Noise Cancelling Headphones,-1,3877.22,2024-09-10,Shipped,invalid_quantity_or_price
+939,151,Noise Cancelling Headphones,-3,4336.99,2025-11-08,returned,invalid_quantity_or_price
+948,536,USB-C Hub,2,82377.48,2024-12-21,Delivered,invalid_quantity_or_price
+958,775,Laptop Stand,-4,329.63,2025-08-06,Delivered,invalid_quantity_or_price
+974,902,Bluetooth Speaker,-3,4891.74,2025-03-28,Delivered,invalid_quantity_or_price
+98,676,Mechanical Keyboard,-2,2608.95,2024-05-23,Processing,invalid_quantity_or_price
