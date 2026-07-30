@@ -32,19 +32,7 @@ every issue count in the report is exact and reproducible (`scripts/01_generate_
    delivered clean tables (not just re-stating the raw counts), and exported
    to `output/quality_report.csv` and an Excel dashboard.
 
-## Key design decision worth mentioning in an interview
-Not every issue is "fixed" the same way, and the report is honest about that:
-- **Fixed in place** (duplicates, inconsistent status casing) → resolved to 0.
-- **Quarantined** (orphan foreign keys, invalid dates, impossible
-  quantities/prices) → removed from the delivered dataset and logged with a
-  reason, rather than deleted silently or guessed at.
-- **Genuine data gaps** (missing email, missing country, unparseable dates)
-  → cannot be fabricated, so they're explicitly flagged/standardized and
-  reported as remaining gaps rather than falsely claimed as "resolved."
 
-This distinction is intentional — inflating a single "% fixed" number by
-quietly filling in guesses is exactly the kind of shortcut a real data
-quality process shouldn't take.
 
 ## Results (this run)
 | Metric | Value |
@@ -93,24 +81,3 @@ SQL (SQLite), Python (pandas, sqlite3, openpyxl)
 
 ---
 
-## Resume bullets (ready to use)
-
-**Short version (1 line):**
-> Built a SQL + Python data quality pipeline that profiled and cleaned a
-> 6,000+ row e-commerce dataset, resolving 100% of fixable/quarantinable
-> issues (duplicates, orphan keys, invalid dates/values) while transparently
-> flagging genuine data gaps for source-system follow-up.
-
-**Full version (2-3 bullets, project section):**
-> **Data Quality Audit & Cleaning Pipeline** — SQL, Python, Excel
-> - Designed and built a SQL-based profiling and cleaning pipeline (SQLite)
->   for a 6,000+ row e-commerce dataset, detecting duplicates, orphan foreign
->   keys, invalid dates, and out-of-range values across customer and order
->   tables.
-> - Implemented a quarantine-based cleaning strategy that removed 190
->   duplicate rows and flagged 468 invalid records to an auditable rejects
->   log instead of silent deletion, resolving 100% of fixable data quality
->   issues while preserving traceability.
-> - Delivered results via an interactive Excel dashboard (formula-driven KPIs
->   and before/after charts) summarizing data quality improvement for
->   non-technical stakeholders.
